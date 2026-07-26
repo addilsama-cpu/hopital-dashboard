@@ -1,0 +1,13 @@
+# Environnements virtuels (NE JAMAIS PUSHER SUR GIT)
+.venv/
+venv/
+ENV/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Fichiers système et IDE
+.vscode/
+.DS_Store
